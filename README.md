@@ -22,21 +22,3 @@
 - #### **SASS**
 
 <br/>
-
-## Author:
-
-- **Gulshan Songara** - **[Portfolio Website](https://gitprofile-gold.vercel.app/)**, **[Linkedin](https://www.linkedin.com/in/https://www.linkedin.com/in/om-u120604/)**
-
-<br/>
-
-## Available Scripts:
-
-#### `npm start`
-
-#### `npm test`
-
-#### `npm run build`
-
-#### `npm run eject`
-
-<br/>
